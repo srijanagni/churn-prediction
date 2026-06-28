@@ -1,0 +1,25 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Data files (do not commit to GitHub)
+data/WA_Fn-UseC_-Telco-Customer-Churn.csv
+data/churn.db
+data/cleaned_churn.csv
+data/churn_predictions.csv
+
+# macOS
+.DS_Store
+
+# Virtual environments
+venv/
+env/
+.env/
+
+# IDE
+.vscode/
+.idea/
